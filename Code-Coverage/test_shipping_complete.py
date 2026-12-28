@@ -15,5 +15,17 @@ def test_heavy_surcharge():
     assert calculate_shipping(150) == 350  # 150*2 + 50
 
 def test_free_shipping_eligible():
-    assert free_shipping_eligible(1000) == True
-    assert free_shipping_eligible(1500) == False
+    assert free_shipping_eligible(1000) is True
+    assert free_shipping_eligible(1500) is True
+    assert free_shipping_eligible(999) is False
+
+
+
+def test_surcharge_starts_above_100():
+    assert calculate_shipping(100) == 200
+    assert calculate_shipping(101) == 252
+
+
+def test_zero_weight_raises():
+    with pytest.raises(ValueError, match="Weight must be positive"):
+        calculate_shipping(0)

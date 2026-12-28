@@ -1,0 +1,7 @@
+[run]
+branch = True
+source = shipping, access
+
+[report]
+show_missing = True
+fail_under = 80
