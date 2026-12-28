@@ -1,13 +1,2 @@
 __pycache__/
 *.pyc
-.venv/
-venv/
-.pytest_cache/
-.coverage
-.coverage.*
-htmlcov/
-.DS_Store
-.git-backup/
-/.local-activities/
-/st211-midterm-*/
-/lab04GroupWork/lab04-Edamame/
