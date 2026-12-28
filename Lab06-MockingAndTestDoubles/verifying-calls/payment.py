@@ -1,5 +1,5 @@
 class paymentGateway:
-    def charge(self, amount): 
+    def charge(self, amount):
         raise NotImplementedError("Real gateway not available in tests.")
 
 class OrderProcessor:

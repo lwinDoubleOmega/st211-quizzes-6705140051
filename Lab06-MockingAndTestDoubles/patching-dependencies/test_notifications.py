@@ -7,3 +7,4 @@ def test_notify_user_without_sending_email():
         mock_send.return_value = True
         result = notify_user("student@siam.ac.th")
     assert result == "Notified student@siam.ac.th"
+    mock_send.assert_called_once_with("student@siam.ac.th", "Welcome!")

@@ -5,3 +5,4 @@ from date_utils import report_name
 def test_report_name(mock_year):
     mock_year.return_value = 2030
     assert report_name() == "Report-2030"
+    mock_year.assert_called_once()
