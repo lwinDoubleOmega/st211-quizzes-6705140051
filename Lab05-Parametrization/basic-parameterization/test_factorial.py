@@ -1,4 +1,4 @@
-import pytest 
+import pytest
 from mathutils import factorial
 
 @pytest.mark.parametrize("n, expected", [
@@ -11,4 +11,3 @@ from mathutils import factorial
 ])
 def test_factorial(n, expected):
     assert factorial(n) == expected
-    

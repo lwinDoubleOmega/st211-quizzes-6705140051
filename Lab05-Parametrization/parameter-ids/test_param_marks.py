@@ -4,7 +4,7 @@ import pytest
     pytest.param(2, 4, id="two_squared"),
     pytest.param(3, 9, id="three_squared"),
     pytest.param(5, 20,id="known_bug",
-    marks=pytest.mark.xfail),
+    marks=pytest.mark.xfail(reason="Example with a wrong expected square", strict=True)),
 ])
 
 def test_square(value, expected):

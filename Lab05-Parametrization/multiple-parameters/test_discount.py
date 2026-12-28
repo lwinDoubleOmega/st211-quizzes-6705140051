@@ -1,4 +1,4 @@
-import pytest 
+import pytest
 from discount import apply_discount
 
 @pytest.mark.parametrize("price, discount, expected", [

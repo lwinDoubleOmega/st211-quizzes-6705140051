@@ -8,4 +8,3 @@ from discount import apply_discount
 ])
 def test_discount(price, percent, expected):
     assert apply_discount(price, percent) == expected
-    
