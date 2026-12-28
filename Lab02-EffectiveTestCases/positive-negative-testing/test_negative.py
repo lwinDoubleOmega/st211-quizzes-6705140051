@@ -1,5 +1,5 @@
 import pytest
-from    validators import validate_email, validate_age
+from validators import validate_email, validate_age
 def test_email_without_at_rejected():
     with pytest.raises(ValueError):
         validate_email("notanemail.com")
