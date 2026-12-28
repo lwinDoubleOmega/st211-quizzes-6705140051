@@ -1,9 +1,9 @@
 import pytest
-from bank import BankAccount
+from fixture_bank import BankAccount
 
 @pytest.fixture
 def account():
-    return BankAccount(100)  # Start with a balance of 100  
+    return BankAccount(100)  # Start with a balance of 100
 
 def test_deposit(account):
     account.deposit(50)
